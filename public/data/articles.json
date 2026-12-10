@@ -7827,6 +7827,93 @@
           "url": "https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over"
         }
       ]
+    },
+    {
+      "id": 15,
+      "slug": "unemployment-websites-down-cyberattacks-17-states-2026",
+      "metaTitle": "Unemployment Websites Down: Cyberattacks Hit 17 States",
+      "metaDescription": "Is your unemployment website down? Cyberattacks have hit systems in at least 17 states. See affected portals, benefit payment updates and what to do next.",
+      "title": "Cyberattacks Hit Unemployment Systems in at Least 17 States",
+      "excerpt": "State unemployment portals have gone offline amid a wave of cyberattacks as federal officials open a criminal investigation into the disruption.",
+      "category": "technology",
+      "date": "10/12/2026",
+      "readTime": "4 Min Read",
+      "image": "/images/cia-seal-us-flag-cybersecurity-image.webp",
+      "imageAlt": "Central Intelligence Agency seal beside the American flag, used as an illustration for cybersecurity news.",
+      "deatilImage": "/images/state-unemployment-benefits-online-access.webp",
+      "deatilImageAlt": "Hands typing on a computer keyboard, illustrating online access to state unemployment benefit systems.",
+      "inlineImage": "/images/unemployment-systems-cyberattack-data-security.webp",
+      "inlineImageAlt": "Digital padlock icons illustrating cybersecurity threats and data protection concerns affecting unemployment insurance systems.",
+      "quote": "We're taking every precaution to keep our system secure. — Maryland Gov. Wes Moore",
+      "heropara": {
+        "para1": "Cyberattacks have hit unemployment insurance systems in at least 17 states, forcing at least seven to take their online portals offline and disrupting a vital service for Americans out of work.",
+        "para2": "The U.S. Department of Labor says a criminal investigation is underway. As of Thursday morning, it was unclear who was behind the activity or whether the incidents were coordinated.",
+        "para3": "A government official in one affected state told The Associated Press that the attacks involved artificial intelligence and began Dec. 4. Authorities have not publicly detailed how AI was used."
+      },
+      "subtitles": {
+        "subtitle1": {
+          "title": "Which State Unemployment Websites Are Down?",
+          "content": [
+            "By Wednesday evening, AP found unemployment sites offline in at least nine states: Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin.",
+            "Not every outage has been confirmed as attack-related. Some states directed people with claims to call while their websites remained unavailable.",
+            "Website notices differed between states, with Kansas citing a technical incident and Wisconsin pointing to maintenance, while Maryland told visitors that its system was offline in response to a cybersecurity incident.",
+            "In Texas, online services covering unemployment benefits, employer taxes and job searches had been unavailable for days under an emergency maintenance notice before the state workforce agency confirmed a cyber incident.",
+            "The disruption matters because states run unemployment insurance programs under federal oversight, and many claimants depend on online accounts to apply for benefits, confirm their eligibility and keep track of payments."
+          ]
+        },
+        "subtitle2": {
+          "title": "Suspicious Claims Raise Fraud Concerns",
+          "content": [
+            "The official who spoke to AP described a spike in claims tied to people who have died, along with an unusual number of changes to claimants' email and banking information. The activity differed from state to state.",
+            "The Washington Post reported that information shared on a Labor Department call with state workforce agencies also flagged unusual activity involving specific email domains.",
+            "Such changes raise concerns that benefit payments could be targeted. Officials have not publicly said whether any money was stolen or how many people may have had personal information exposed.",
+            "In Texas, the shutdown followed residents' reports that their accounts had been hijacked overnight, according to BleepingComputer. The state has not said whether those reports are connected to the incident."
+          ]
+        },
+        "subtitle3": {
+          "title": "Texas, Maryland and Wisconsin Respond",
+          "content": [
+            "The Texas Workforce Commission said it is working with state cybersecurity and technology officials on its response. \"Core functions, including unemployment benefit payments for eligible claimants, continue,\" the agency said. It expects payments to continue for eligible people who submitted their requests on time.",
+            "Maryland said its BEACON system was \"temporarily offline in response to a cybersecurity incident\" to protect user data. Gov. Wes Moore acknowledged that several states were managing outages. \"We're taking every precaution to keep our system secure,\" he wrote on social media.",
+            "Wisconsin also pulled its portal to protect claimant information after reports of attempted intrusions. A spokesperson for Gov. Tony Evers said technicians were working to restore access, and claims were still being processed."
+          ]
+        },
+        "subtitle4": {
+          "title": "AI Threat Puts Government Systems on Alert",
+          "content": [
+            "On Nov. 30, the Cybersecurity and Infrastructure Security Agency warned about AI-powered frameworks that can automate stages of a cyberattack. Authorities have not publicly linked those tools to the unemployment incidents.",
+            "Governments abroad have faced similar threats. Britain's pensions department recently took services offline after what officials called an AI-enabled attack, while Canada said an AI-driven attack breached its export permit system.",
+            "Haywood Talcove, chief executive of LexisNexis Risk Solutions Government, told AP he believes the attacks could become, or may already be, more widespread. He urged agencies to block AI agents for now."
+          ]
+        },
+        "subtitle5": {
+          "title": "What Unemployment Claimants Should Do Now",
+          "content": [
+            "People receiving or seeking benefits should go directly to their state labor agency's official website and avoid links in unexpected emails or text messages.",
+            "If a portal is unavailable, claimants should follow the agency's phone or alternative filing instructions and keep a record of each attempt. That could help resolve questions about missed filing deadlines.",
+            "Once access returns, users should review their contact details, bank information and payment history, and report any unfamiliar changes immediately.",
+            "Key questions remain, including who carried out the attacks, what information may have been accessed and when all affected systems will be safely restored."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "The Associated Press: unemployment systems cyberattacks",
+          "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
+        },
+        {
+          "label": "CBS News: state unemployment website outages",
+          "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+        },
+        {
+          "label": "CNBC (Reuters): unemployment insurance websites down",
+          "url": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html"
+        },
+        {
+          "label": "BleepingComputer: Texas and Maryland confirm cyber incidents",
+          "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+        }
+      ]
     }
   ],
   "investigation": [
