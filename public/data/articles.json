@@ -3449,6 +3449,88 @@
           "url": "https://www.kpbs.org/news/national/2026/11/25/kilmar-abrego-garcia-leaves-u-s-voluntarily-for-spain"
         }
       ]
+    },
+    {
+      "id": 22,
+      "slug": "trump-g20-summit-doral-energy-ai-push",
+      "metaTitle": "Trump Pushes Energy and AI Agenda at G20 Summit Florida",
+      "metaDescription": "Trump opens G20 day two in Doral urging leaders to expand energy output and AI innovations as Ukraine and communiqué doubts linger before a dinner with Xi.",
+      "title": "Trump Pushes Energy and AI Agenda on Final Day of G20 Summit in Doral",
+      "excerpt": "Trump opens G20 day two in Doral urging leaders to expand energy output and AI innovations as Ukraine and communiqué doubts linger before a dinner with Xi.",
+      "category": "politics",
+      "date": "15/12/2026",
+      "readTime": "4 Min Read",
+      "image": "/images/g20-summit-miami-2026-first-img.webp",
+      "imageAlt": "World leaders and spouses pose for the official G20 Miami 2026 family photo in front of national flags and the G20 logo",
+      "deatilImage": "/images/g20-summit-miami-2026-second-image.webp",
+      "deatilImageAlt": "G20 leaders seated around a circular table at the Miami 2026 summit while photographers film from a raised platform and a screen shows a remote speaker",
+      "inlineImage": "/images/g20-summit-miami-2026-third-image.webp",
+      "inlineImageAlt": "Leaders seated behind United Kingdom, China, United States, Türkiye and Germany nameplates beneath the G20 Miami 2026 logo during a plenary session",
+      "quote": "\"The world needs more energy to promote economic growth and prosperity.\" — Norwegian Prime Minister Jonas Gahr Støre",
+      "heropara": {
+        "para1": "President Donald Trump opened the final day of the G20 summit in Doral by urging leaders to boost energy production and back AI innovation.",
+        "para2": "Divisions over Ukraine, energy strategy and AI risks marked Monday's opening day, leaving a joint communiqué in doubt.",
+        "para3": "The summit ends with a Trump press conference and a private dinner with Chinese President Xi Jinping."
+      },
+      "subtitles": {
+        "subtitle1": {
+          "title": "Trump Pushes G20 Leaders on Energy and AI at Doral",
+          "content": [
+            "DORAL, Fla. — President Donald Trump opened the final day of the G20 summit on Tuesday with a call for the world's largest economies to raise energy output and back faster progress in artificial intelligence.",
+            "The morning session at Trump National Doral Miami is designed to secure a clear pledge on higher energy production and stronger energy industries, followed by a separate AI discussion that the president is hosting himself.",
+            "Monday's opening day exposed sharp divisions. Leaders from Finland, Britain and Russia all warned about AI risks, and Vladimir Putin, speaking by video, urged rigorous control over the military use of the technology.",
+            "Whether leaders can agree on a joint communiqué is still uncertain, because G20 foreign ministers meeting in Atlanta in October also ended without one, which leaves the host with little precedent to build on this week.",
+            "On Monday evening, leaders dined at Mar-a-Lago with technology chiefs including Elon Musk, Sam Altman and Dario Amodei, and Trump answered sharp European criticism of his approach by saying that it takes two to tango."
+          ]
+        },
+        "subtitle2": {
+          "title": "Energy Strategy Splits the US and Its European Allies",
+          "content": [
+            "Trump arrives buoyed by a new law that speeds up permitting reviews for energy and infrastructure projects, and he keeps pressing for more oil drilling and coal extraction across the American economy.",
+            "Many European allies see the issue differently. More than 20 percent of the energy consumed in the European Union comes from renewables, compared with roughly 9 percent in the United States, and Brussels has set a 42.5 percent target for 2030.",
+            "Europe has also absorbed sharper energy price shocks than America from the war in Ukraine and the US conflict with Iran, which is why many capitals value resilience and secure supply above raw production targets.",
+            "Norway's prime minister, Jonas Gahr Støre, captured that balance on Monday. His country sits outside the G20 but attends at Trump's invitation, and he promised stable oil and gas supplies alongside deeper emission cuts and renewable investment."
+          ]
+        },
+        "subtitle3": {
+          "title": "Caucasus and Central Asia Leaders Join Trump Route Signing",
+          "content": [
+            "Before the energy talks, Trump is meeting leaders from the South Caucasus and Central Asia. None of their countries belong to the G20, but Washington has courted them for their location near Russia and China and their economic promise.",
+            "The centerpiece is a signing ceremony tied to a transit corridor that will carry the name Trump Route for International Peace and Prosperity. Leaders of Azerbaijan, Armenia, Uzbekistan and Kazakhstan are expected to take part.",
+            "The route grew out of a peace summit Trump convened in Washington last year, when Armenia and Azerbaijan signed a deal to reopen key transport links. This month he also moved to permanently lift long-standing restrictions on Azerbaijan."
+          ]
+        },
+        "subtitle4": {
+          "title": "Ukraine War Still Shadows the G20 Agenda",
+          "content": [
+            "The administration tried to play down Ukraine, yet the nearly five-year-old war proved impossible to ignore. Several European leaders condemned Putin, who joined remotely, and urged him to stop the fighting.",
+            "His video appearance irritated Western allies and underlined how far the group remains from the unity Trump hopes to showcase on energy and technology. The split also explains the doubts surrounding a shared closing statement.",
+            "For businesses, the practical question is whether the summit produces any concrete commitments on energy supply, AI safeguards and trade, or only broad language that leaves the hardest decisions to individual governments."
+          ]
+        },
+        "subtitle5": {
+          "title": "Trump Closes the Summit With a Dinner for Xi",
+          "content": [
+            "The last major event is a press conference at Doral, after which Trump will host Chinese President Xi Jinping for a private dinner, their fourth meeting this year.",
+            "US officials have lowered expectations for any breakthrough, describing the evening as a friendly gesture that returns a meal Xi hosted for Trump in Shenzhen last month.",
+            "Final summit results, including whether any joint statement emerges, were still pending at the time of writing. This report will be updated as the leaders wrap up their talks in Doral."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Associated Press: Trump will press G20 leaders for more energy production and make a brighter pitch for AI",
+          "url": "https://www.bostonglobe.com/2026/12/15/nation/g20-summit/"
+        },
+        {
+          "label": "AFP: G20 leaders to wrestle over AI ahead of Trump-Xi dinner",
+          "url": "https://www.hurriyetdailynews.com/g20-leaders-to-wrestle-over-ai-ahead-of-trump-xi-dinner-230570"
+        },
+        {
+          "label": "PBS NewsHour: G20 summit opens at Trump's golf resort with AI, energy and trade on agenda",
+          "url": "https://www.pbs.org/newshour/show/g20-summit-opens-at-trumps-golf-resort-with-ai-energy-and-trade-on-agenda"
+        }
+      ]
     }
   ],
   "business": [
