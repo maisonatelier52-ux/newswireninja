@@ -3531,6 +3531,85 @@
           "url": "https://www.pbs.org/newshour/show/g20-summit-opens-at-trumps-golf-resort-with-ai-energy-and-trade-on-agenda"
         }
       ]
+    },
+    {
+      "id": 23,
+      "slug": "trump-bessent-lutnick-nvidia-china-chip-export-dispute",
+      "metaTitle": "Trump Says Bessent, Lutnick Settled Nvidia Chip Dispute",
+      "metaDescription": "Trump says Bessent and Lutnick settled their feud over Nvidia chip exports to China, a day after Lutnick's combative Senate hearing on the Megaspeed probe.",
+      "title": "Trump Says Bessent and Lutnick Settled Nvidia Chip Export Dispute Over China",
+      "excerpt": "Trump says Bessent and Lutnick settled their feud over Nvidia chip exports to China, a day after Lutnick's combative Senate hearing on the Megaspeed probe.",
+      "category": "politics",
+      "date": "19/12/2026",
+      "readTime": "3 Min Read",
+      "image": "/images/nvidia-china-chip-export-dispute-cabinet-meeting-img.webp",
+      "imageAlt": "Two officials in a formal office with a US flag, one seated and one standing and speaking, during the Nvidia China chip export dispute",
+      "quote": "\"I think that's pretty well straightened out.\" — President Donald Trump",
+      "heropara": {
+        "para1": "President Donald Trump said Friday that Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick have resolved their dispute over Nvidia chip exports to China.",
+        "para2": "The comments came one day after Lutnick's combative Senate Banking Committee hearing on the Megaspeed chip-smuggling probe.",
+        "para3": "No formal change to US export rules has been announced, and congressional scrutiny is continuing."
+      },
+      "subtitles": {
+        "subtitle1": {
+          "title": "Trump Says Bessent and Lutnick Have Settled Their Chip Feud",
+          "content": [
+            "PALM BEACH, Fla. — President Donald Trump said Friday that Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick have settled their feud over Nvidia chip exports to China, after an unusually public rift between two senior cabinet members.",
+            "Speaking to reporters at Mar-a-Lago during a state visit by South Korean President Lee Jae Myung, Trump said he joined a meeting with the two officials and White House Chief of Staff Stephen Miller on Friday.",
+            "Trump called the two officials very different types but said they left the meeting united, suggesting they were saying much the same thing in different words or had simply misunderstood each other's position on chips.",
+            "The feud flared again after Lutnick told senators Thursday that Bessent and Trade Representative Jamieson Greer owned the blacklist calls, while Bessent has said Commerce held up the Megaspeed listing for several months.",
+            "Trump's remarks did not announce any change to US chip export rules, and senators from both parties are still demanding records and clear answers about why Megaspeed reached the Commerce entity list only in November."
+          ]
+        },
+        "subtitle2": {
+          "title": "Lutnick Defends His Record in Combative Senate Hearing",
+          "content": [
+            "Lutnick appeared before the Senate Banking Committee on Thursday in a hearing that ran more than three hours. He told senators he would not sit quietly while being called soft on national security, and he labeled some of their questions unfair.",
+            "Lawmakers from both parties focused on the roughly 18-month gap between Nvidia placing Megaspeed on its internal no-sell list and Commerce adding the company to its entity list, which requires suppliers to obtain a government license. Lutnick called the two steps effectively the same, a claim several senators openly doubted.",
+            "He dismissed questions about his family's finances and his former firm, Cantor Fitzgerald, as fake news. The firm says Lutnick holds no ownership stake. He also predicted former Megaspeed executive Alice Huang would be indicted very soon, but Attorney General Todd Blanche later said he knew of no imminent indictment."
+          ]
+        },
+        "subtitle3": {
+          "title": "Megaspeed Probe Puts Nvidia Chip Smuggling Claims in Focus",
+          "content": [
+            "Megaspeed is a Singapore-based data center company that US officials suspect of helping divert advanced Nvidia processors to China. The company has denied wrongdoing, and lawmakers have pressed the administration on why it was not blacklisted sooner.",
+            "Scrutiny intensified in November after Nvidia's Jensen Huang admitted an affair with Alice Huang, a former Megaspeed executive whom US officials accuse of ties to Chinese intelligence. China denies the allegation, and she has not been charged."
+          ]
+        },
+        "subtitle4": {
+          "title": "Congress Keeps Up Pressure on Chip Export Controls",
+          "content": [
+            "Banking Committee Chair Tim Scott, a South Carolina Republican, asked for records, including text messages, from Lutnick, Bessent and Greer. The panel also sent letters seeking appearances by Nvidia's board, Commerce Undersecretary Jeffrey Kessler and Nvidia general counsel Tim Teter.",
+            "Senators have until Christmas Eve to submit written questions to Lutnick. Meanwhile, the House failed again this week to advance the National Defense Authorization Act, which includes new limits on exports of powerful AI chips."
+          ]
+        },
+        "subtitle5": {
+          "title": "What Comes Next for US Chip Export Policy",
+          "content": [
+            "Trump has swung between tightening and loosening chip sales to China. Last December he said Nvidia could sell its H200 chip to approved Chinese customers, with 25 percent of the revenue going to the US government.",
+            "After Thursday's hearing, Trump said in a call-in interview that he had heard Lutnick handled himself well, signaling continued White House backing for the Commerce secretary.",
+            "The next markers are whether prosecutors bring charges tied to Megaspeed, whether Lutnick and others hand over the records senators requested, and whether Congress writes tighter chip limits into law. For now, the announcement signals peace between two cabinet rivals, not a new policy."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "Reuters: Trump says Bessent, Lutnick straightened out China chip export dispute",
+          "url": "https://www.reuters.com/world/us/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-2026-12-19/"
+        },
+        {
+          "label": "Reuters: Senators press Commerce Secretary over Nvidia chip smuggling",
+          "url": "https://www.reuters.com/legal/government/senators-press-commerce-secretary-over-nvidia-chip-smuggling-2026-12-17/"
+        },
+        {
+          "label": "NPR: In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
+        },
+        {
+          "label": "AP: Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+          "url": "https://www.itv.com/news/2026-12-17/lutnick-shifts-blame-over-nvidia-ai-chip-sales-at-senate-hearing"
+        }
+      ]
     }
   ],
   "business": [
