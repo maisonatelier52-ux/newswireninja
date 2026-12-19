@@ -522,10 +522,18 @@
         }
       },
       "sources": [
-        {
-          "label": "Associated Press: protests over ICE presence at Olympics",
-          "url": "https://wtop.com/world/2026/01/demonstrators-in-milan-protest-ice-unit-at-winter-olympics-criticizing-creeping-fascism/"
-        }
+         {
+            "label": "Reuters via Investing.com – US ICE agents going to Winter Olympics sparks anger in Italy",
+            "url": "https://www.investing.com/news/world-news/us-ice-agents-to-support-security-at-winter-olympics-in-italy-source-confirms-4467877"
+          },
+          {
+            "label": "Associated Press via The Boston Globe – US sending ICE unit to Winter Olympics",
+            "url": "https://www.bostonglobe.com/2026/01/27/sports/ice-agents-will-have-a-security-role-at-milan-cortina-olympics/"
+          },
+          {
+            "label": "Euronews – ICE agents' role in Milan-Cortina Olympics sparks criticism in Italy",
+            "url": "https://www.euronews.com/2026/01/27/ice-agents-role-in-milan-cortina-olympics-sparks-criticism-in-italy"
+          }
       ]
     },
     {
@@ -1600,10 +1608,18 @@
         }
       },
       "sources": [
-        {
-          "label": "Associated Press: senator questions Pentagon restrictions involving Canada",
-          "url": "https://abcnews.com/US/wireStory/us-senator-pentagon-restrictions-canada-focus-tanks-social-138347622"
-        }
+         {
+            "label": "Associated Press via The Washington Post – Pentagon restrictions on Canada",
+            "url": "https://www.washingtonpost.com/world/2026/11/21/pentagon-canada-halifax-security-forum-think-tanks/d2b2dc7a-e5e0-11f1-a99e-b3e3805c6b8b_story.html"
+          },
+          {
+            "label": "Reuters via Investing.com – Canada defense minister sees no shift in US military ties",
+            "url": "https://www.investing.com/news/world-news/canada-defense-minister-says-no-shift-in-us-military-ties-5043483"
+          },
+          {
+            "label": "Associated Press via Newsday – Senator discusses Pentagon restrictions on Canada",
+            "url": "https://newsday.atexcloud.io/news/nation/pentagon-canada-halifax-security-forum-think-tanks-b82764"
+          }
       ]
     },
     {
@@ -3288,8 +3304,16 @@
       },
       "sources": [
         {
-          "label": "Associated Press: judge temporarily blocks golf course changes",
-          "url": "https://abcnews.com/US/wireStory/judge-temporarily-blocks-trump-moving-ahead-washington-public-138150527"
+          "label": "Associated Press via Audacy – Judge temporarily blocks golf course redevelopment",
+          "url": "https://www.audacy.com/wwl/news/politics/trump-washington-golf-course-east-potomac-injunction-df0f89f28f2a216faf09b3d63cdb6f9a"
+        },
+        {
+          "label": "U.S. District Court – Temporary Restraining Order, November 14, 2026",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.289401/gov.uscourts.dcd.289401.159.0_1.pdf"
+        },
+        {
+          "label": "Democracy Forward – Emergency court action protecting East Potomac Park",
+          "url": "https://democracyforward.org/news/press-releases/day-before-planned-closure-emergency-action-granted-to-protect-east-potomac-park/"
         }
       ]
     },
