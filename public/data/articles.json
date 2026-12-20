@@ -7100,6 +7100,83 @@
           "url": "https://www.fox9.com/sports/vikings-without-3-starters-patriots-thursday-night-blake-cashman-questionable"
         }
       ]
+    },
+    {
+      "id": 22,
+      "slug": "senate-passes-protect-college-sports-act-sends-to-trump-2026",
+      "metaTitle": "Protect College Sports Act Passes Senate, Goes to Trump",
+      "metaDescription": "The Senate cleared the Protect College Sports Act 71-27, sending NIL, transfer and international athlete cap overhaul to President Trump for his signature.",
+      "title": "Congress Sends Landmark College Sports Bill to Trump After 71-27 Senate Vote",
+      "excerpt": "The Senate approved the Protect College Sports Act 71-27 early Sunday, sending national rules on athlete pay, transfers and international rosters to President Trump.",
+      "category": "sports",
+      "date": "20/12/2026",
+      "readTime": "4 Min Read",
+      "image": "/images/texas-tech-running-back-miami-defender-college-football-playoff.webp",
+      "imageAlt": "Texas Tech running back in a white number 8 jersey carries the football as a Miami defender in an orange jersey reaches to tackle him during a College Football Playoff game",
+      "quote": "“Thousands of student athletes are counting on us,” Sen. Ted Cruz said as the Senate began voting.",
+      "heropara": {
+        "para1": "The U.S. Senate gave final approval to the Protect College Sports Act early Sunday, voting 71-27 to send a sweeping college sports overhaul to President Donald Trump’s desk.",
+        "para2": "The measure sets national rules for athlete pay, name, image and likeness (NIL) deals and transfers, and it passed just before Congress leaves Washington for the holiday break.",
+        "para3": "Sen. Ted Cruz, a Texas Republican, and Sen. Maria Cantwell, a Washington Democrat, led the push, while critics warn the package could limit athletes’ earnings."
+      },
+      "subtitles": {
+        "subtitle1": {
+          "title": "Senate Sends College Sports Overhaul to Trump",
+          "content": [
+            "The Senate approved the Protect College Sports Act by a 71-27 vote shortly after midnight Sunday, sending a sweeping overhaul of college athletics to President Donald Trump.",
+            "Cruz, who led the effort with Cantwell, told colleagues that thousands of student athletes were counting on lawmakers to act as voting began during a rare post-midnight session.",
+            "The bill creates national rules for athlete compensation, NIL deals and transfers, and it gives colleges and athletic associations greater legal protection to enforce certain rules through a limited antitrust exemption.",
+            "Supporters say the package will end the chaos and bring stability to college sports, while critics say it comes at the expense of athletes who recently gained the right to profit and leaves employee status unresolved.",
+            "Trump has long supported the measure, and Cruz said the president hopes to sign it during a College Football Playoff game, which would give the bill a made-for-television ceremony on one of the sport’s biggest stages."
+          ]
+        },
+        "subtitle2": {
+          "title": "What the Protect College Sports Act Changes",
+          "content": [
+            "The 2025 House settlement lets colleges share roughly 22% of certain revenues with athletes. The new bill would allow schools to spend another $27.5 million a year to retain athletes, including $5 million tied to pay for athletes in non-revenue sports such as women’s and Olympic programs.",
+            "Name, image and likeness deals still stand, but they must be legitimate commercial endorsements rather than pay-for-play arrangements. The legislation also reins in booster and collective spending that has pushed up the cost of building football and basketball rosters.",
+            "Athletes would generally receive five years of eligibility and one penalty-free transfer. The revised House version also raised the funding cap for a student-athlete health fund to $200 million."
+          ]
+        },
+        "subtitle3": {
+          "title": "International Athlete Cap Draws Backlash",
+          "content": [
+            "The most contentious change is a 20% cap on international athletes for most Division I rosters, starting in 2029. The House added the limit late in the process, and it has drawn pushback from lawmakers in both parties.",
+            "The impact could be significant. Foreign-born runners scored every point for the winning teams at last month’s NCAA cross country championships, and top-ranked Illinois men’s basketball has five Europeans on its 15-man roster.",
+            "North Dakota’s congressional delegation voiced especially strong opposition. Republican Rep. Julie Fedorchak said the cap would severely damage college hockey programs, while GOP Sen. Kevin Cramer called it a bridge too far. Arizona basketball coach Tommy Lloyd also criticized the addition."
+          ]
+        },
+        "subtitle4": {
+          "title": "Coach Buyouts and a Rocky Road to Passage",
+          "content": [
+            "Another late provision would limit what is owed when a coach’s contract is terminated early to less than one year of average base salary. Conferences earning more than $600 million a year would also face new limits on mergers and media-rights acquisitions.",
+            "The road to Sunday’s vote was rocky. The Senate first passed a version 77-22 on Sept. 28, the House then blocked it earlier this month, and lawmakers revived the effort with a revised bill that cleared the House 218-205 on Dec. 15.",
+            "Critics, including Sen. Chris Van Hollen and Rep. Jim McGovern, say the bill effectively caps athlete earnings while setting no salary limit for coaches."
+          ]
+        },
+        "subtitle5": {
+          "title": "What Comes Next for College Sports",
+          "content": [
+            "The bill now heads to Trump, who has said he would sign it immediately once it reaches his desk.",
+            "Cantwell and Sen. Chris Coons, D-Del., have indicated they would work to change the international cap when the new Congress convenes next month, though any rewrite could prove difficult with Trump in the White House for another two years.",
+            "The international cap would not take effect until 2029, giving schools and sports such as hockey time to prepare."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "AP News: Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "url": "https://apnews.com/article/college-sports-act-senate-athlete-pay-rules-97d175c45cdc117b49c986e8622997bf"
+        },
+        {
+          "label": "Fox Sports (AP): House passes revised college sports bill with limits on international athletes and coaches’ buyouts",
+          "url": "https://www.foxsports.com/articles/nhl/house-passes-revised-college-sports-bill-with-limits-on-international-athletes-and-coaches-buyouts"
+        },
+        {
+          "label": "U.S. Senate Commerce Committee: Senate Overwhelmingly Passes Protect College Sports Act",
+          "url": "https://www.commerce.senate.gov/press/rep/release/senate-overwhelmingly-passes-protect-college-sports-act/"
+        }
+      ]
     }
   ],
   "technology": [
