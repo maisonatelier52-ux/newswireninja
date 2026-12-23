@@ -8339,6 +8339,83 @@
           "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
         }
       ]
+    },
+    {
+      "id": 16,
+      "slug": "california-waymo-penalty-over-minors",
+      "metaTitle": "Waymo Fine: California Seeks $2.5M Over Minor Riders",
+      "metaDescription": "California proposes a $2.5 million Waymo fine over 387 alleged violations involving minors. See what regulators found and what happens next for the firm.",
+      "title": "California Proposes $2.5 Million Waymo Penalty Over Minors",
+      "excerpt": "State utility regulators say Waymo broke rules on underage riders 387 times. The robotaxi company disputes the allegations and plans to seek a hearing.",
+      "category": "technology",
+      "date": "12/23/2026",
+      "readTime": "4 Min Read",
+      "image": "/images/waymo-robotaxi-california-minor-rider-penalty.webp",
+      "imageAlt": "White Waymo robotaxi with rooftop sensors driving past a brick building on a city street",
+      "quote": "We dispute this proposed order and will seek a hearing. — Waymo spokesperson, to Reuters",
+      "heropara": {
+        "para1": "SAN FRANCISCO — California regulators are seeking a $2.5 million penalty against Waymo, alleging the Alphabet-owned robotaxi company violated state rules that bar children from riding in driverless vehicles without an adult.",
+        "para2": "Staff at the California Public Utilities Commission announced the proposed enforcement order Tuesday, Dec. 22. It cites 387 alleged violations between Aug. 1, 2023, and July 31, 2025.",
+        "para3": "The fine is not final, and no payment has been ordered. The commission is scheduled to consider the proposal Feb. 4, 2027, and Waymo says it will contest it."
+      },
+      "subtitles": {
+        "subtitle1": {
+          "title": "What California Alleges in the Waymo Penalty Case",
+          "content": [
+            "The proposed order divides the allegations into two groups. Staff counted 355 violations tied to trips booked through accounts that minors had opened.",
+            "The other 32 involve transporting children who had no adult with them. Staff allege that Waymo allowed each of 32 accounts to carry unaccompanied minors.",
+            "Under existing California requirements, only adults who are at least 18 years old may book a driverless passenger trip, and companies are prohibited from carrying anyone younger in an autonomous vehicle without an adult.",
+            "Beyond the money, Waymo would have to adopt procedures that stop minors from booking trips or riding alone, while also detecting violations, quickly restricting them and correcting any compliance failures that arise.",
+            "The company would also need to certify those safeguards in writing within 120 days of the order's adoption and file yearly reports for three years on underage accounts, unaccompanied trips and any corrective steps taken."
+          ]
+        },
+        "subtitle2": {
+          "title": "Santa Monica Shooting Prompted the Investigation",
+          "content": [
+            "The commission's Transportation Enforcement Branch opened its inquiry after a June 2025 shooting in Santa Monica. Two minors riding in a Waymo vehicle were injured.",
+            "Investigators then examined the company's compliance with rules on underage passengers over a two-year period and concluded that multiple violations had occurred.",
+            "The review reached back to August 2023 and ran through July 2025. The resulting allegations concern how the company handled minors as customers and passengers, not the shooting itself."
+          ]
+        },
+        "subtitle3": {
+          "title": "Waymo Disputes the Proposed Fine",
+          "content": [
+            "Waymo is pushing back. \"We dispute this proposed order and will seek a hearing,\" a company spokesperson told Reuters, adding that Waymo would keep working with the commission on new rules for teen riders.",
+            "The company says it bars California minors from creating accounts or riding alone. It also says its enforcement measures include age identification for accounts and automated detection of underage passengers inside vehicles.",
+            "Those assurances are likely to be tested if the dispute moves to a hearing. The staff findings remain allegations, and the five-member commission has not ruled on whether Waymo broke any rules."
+          ]
+        },
+        "subtitle4": {
+          "title": "Can Minors Ride Waymo Alone in California?",
+          "content": [
+            "No. Current state rules do not allow anyone under 18 to ride in a driverless Waymo without an adult. The rule also means an adult must be the one who books the trip, so parents cannot treat a robotaxi as a solo school run or weekend ride for a teenager.",
+            "That could eventually change. In a separate rulemaking, the commission is weighing whether, and under what conditions, autonomous vehicle companies may carry unaccompanied minors. CPUC staff filed a proposal in that proceeding Dec. 9.",
+            "Waymo says it already offers accounts to teens ages 13 to 17 in eight metro areas outside California. The enforcement case is separate from the rulemaking and focuses on past conduct, so any future change to the rules would not by itself resolve the allegations now before regulators."
+          ]
+        },
+        "subtitle5": {
+          "title": "What Happens Next for Waymo",
+          "content": [
+            "Waymo has 30 days to either agree to pay the penalty to the state's General Fund, pending commission approval, or request a hearing. The company has signaled it will take the second route, which means the matter could extend beyond the initial February agenda date.",
+            "The case adds to the regulatory pressure on the robotaxi operator, which also faces federal scrutiny. In November, the California Department of Motor Vehicles barred its driverless vehicles from state freeways over safety concerns, a separate action involving construction zone incidents.",
+            "For California riders, nothing about the proposed penalty suspends Waymo service. The key dates to watch are the company's hearing request and the commission's next steps in early 2027."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "California Public Utilities Commission: proposed Waymo penalty",
+          "url": "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-staff-issue-proposal-penalizing-waymo-millions-for-violations"
+        },
+        {
+          "label": "Reuters: California proposes $2.5 million Waymo penalty",
+          "url": "https://www.reuters.com/legal/litigation/california-proposes-25-million-penalty-waymo-over-transporting-minors-2026-12-23/"
+        },
+        {
+          "label": "Al Jazeera: Waymo freeway rides suspended after California ban",
+          "url": "https://www.aljazeera.com/news/2026/11/18/waymo-suspends-driverless-freeway-rides-across-us-after-california-ban"
+        }
+      ]
     }
   ],
   "investigation": [
