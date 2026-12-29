@@ -3634,6 +3634,102 @@
           "url": "https://www.itv.com/news/2026-12-17/lutnick-shifts-blame-over-nvidia-ai-chip-sales-at-senate-hearing"
         }
       ]
+    },
+    {
+      "id": 24,
+      "slug": "trump-cuba-strikes-democrats-war-powers",
+      "metaTitle": "US Strikes on Cuba: Democrats Move to Limit Trump Power",
+      "metaDescription": "Trump faces growing questions over US strikes on Cuba as Democrats plan war powers votes, Havana cuts diplomatic ties and allies urge a halt to more force.",
+      "title": "Trump Faces Mounting Pressure Over Cuba Strikes as Democrats Push War Powers Limits",
+      "excerpt": "Democrats are preparing to challenge President Trump’s authority after US strikes on Cuba, as questions grow over whether Havana posed any imminent threat.",
+      "category": "politics",
+      "date": "29/12/2026",
+      "readTime": "3 Min Read",
+      "keywords": [
+        "US strikes Cuba",
+        "Cuba strikes",
+        "Trump Cuba news",
+        "why did the US strike Cuba",
+        "war powers resolution",
+        "Cuba drone threat",
+        "US Cuba relations"
+      ],
+      "image": "/images/us-senate-news-conference-war-powers.webp",
+      "imageAlt": "Lawmaker speaks at a United States Senate podium as colleagues stand in front of American flags on Capitol Hill",
+      "detailImage": "/images/president-remarks-officials-lectern.webp",
+      "detailImageAlt": "US president delivers remarks at a lectern with the presidential seal as two officials stand behind him",
+      "inlineImage": "/images/hands-off-cuba-protest-sign.webp",
+      "inlineImageAlt": "Protester holds a “Hands Off Cuba! No War! No Blockade!” sign during a nighttime rally",
+      "quote": "“The presidency is not a license to wage war on a whim.” — Sen. Chuck Schumer",
+      "heropara": {
+        "para1": "WASHINGTON — President Donald Trump faced mounting pressure Tuesday to justify U.S. military strikes on Cuba as Democrats prepared to limit his authority to order further attacks.",
+        "para2": "The fight comes days before Democrats take control of both chambers of Congress on Jan. 3.",
+        "para3": "Cuba has severed diplomatic relations with Washington and rejected the administration’s case for Monday’s pre-dawn operation."
+      },
+      "subtitles": {
+        "subtitle1": {
+          "title": "Questions Grow Over Why the US Struck Cuba",
+          "content": [
+            "Trump says the strikes hit a military facility and naval shipyard at the Port of Havana to wipe out Cuba’s attack drone and missile program. He has described it as a direct threat to the United States.",
+            "He has also signaled that the first phase of the campaign may not be the last.",
+            "Administration officials, however, acknowledged to congressional leaders that Cuba was not planning an imminent attack on the United States, ABC News reported, citing multiple sources familiar with Monday’s discussions.",
+            "Two U.S. officials familiar with intelligence assessments also told Reuters that the available information does not show Cuba can launch a drone attack against the U.S., and they suggested its technology is outdated.",
+            "Secretary of State Marco Rubio has argued that proof of an imminent threat is not required for a preemptive strike, according to ABC, a position that is likely to face close scrutiny when the new Congress gets to work."
+          ]
+        },
+        "subtitle2": {
+          "title": "Democrats Prepare War Powers Resolution",
+          "content": [
+            "Incoming Senate Majority Leader Chuck Schumer and House Democratic Leader Hakeem Jeffries, who is set to become speaker, say Congress was not properly consulted or notified before the attack.",
+            "Sen. Mark Warner of Virginia and Rep. Jim Himes of Connecticut, the incoming intelligence committee chairmen, said neither the intelligence they reviewed nor Monday’s briefing pointed to an imminent threat. They also warned that the strikes could push Cuba to build up its military, raising the risk of further escalation.",
+            "Jeffries has said the new House will take up a war powers resolution covering Cuba and Iran. Sen. Tim Kaine of Virginia has also raised cutting off Pentagon money for unauthorized wars.",
+            "Oversight hearings are expected quickly. Sen. Chris Coons, incoming chairman of the Foreign Relations Committee, said Rubio has agreed to testify in January."
+          ]
+        },
+        "subtitle3": {
+          "title": "Republicans Split on the Military Operation",
+          "content": [
+            "Several Republicans have backed the president. Sen. Bernie Moreno of Ohio called the operation limited and defensive, while Rep. Jim Jordan argued that Cuba should not be allowed to hold weapons that threaten Americans.",
+            "Others want answers. Sens. Lisa Murkowski of Alaska, Mike Lee of Utah and Todd Young of Indiana have sought more information, adding a note of caution within the president’s own party.",
+            "Sen. John Curtis of Utah said sustained conflicts and less immediate threats require approval from Congress, though he noted that presidents can respond to urgent dangers on their own."
+          ]
+        },
+        "subtitle4": {
+          "title": "Cuba Cuts Ties as Allies Urge Restraint",
+          "content": [
+            "Cuban President Miguel Díaz-Canel has condemned the attack as unjustified and said his country is prepared to defend itself, though it does not want escalation. Trump has warned that any Cuban offensive would bring a far more severe response.",
+            "Cuba’s ambassador has also denied that Havana ever planned to attack the United States.",
+            "Brazil, Canada and Mexico issued a joint statement Monday urging Washington to avoid further military action. The three governments stressed respect for Cuban sovereignty, protection of civilians and access to humanitarian aid."
+          ]
+        },
+        "subtitle5": {
+          "title": "What Happens Next in the Cuba Crisis",
+          "content": [
+            "The strikes followed months of rising tension, during which Washington cut off the island’s fuel supply and tightened sanctions. Cuba was already struggling with severe shortages and lengthy blackouts.",
+            "Trump has said Rubio was scheduled to speak with senior Cuban officials Tuesday, though the break in formal relations clouds the outlook for diplomacy.",
+            "Travelers are already feeling the effects. The State Department has urged Americans to reconsider travel to Cuba, and American Airlines has paused its flights to the island through the end of the year.",
+            "The bigger test arrives in January, when Democrats gain the power to force votes and call witnesses. Whether they can restrain the president will depend partly on how many Republicans are willing to join them."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "AP: Democrats vow to quickly restrain Trump on Cuba",
+          "url": "https://abcnews.com/US/wireStory/democrats-vow-quickly-restrain-trump-cuba-power-congress-139218879"
+        },
+        {
+          "label": "ABC News: Cuba strikes live updates",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+        },
+        {
+          "label": "Reuters: Trump faces mounting questions over Cuba strikes",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-faces-mounting-questions-over-060329456.html"
+        },
+        {
+          "label": "Government of Canada: Joint statement on Cuba",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/12/joint-statement-by-the-foreign-ministers-of-canada-brazil-and-mexico-on-the-situation-in-cuba.html"
+        }
+      ]
     }
   ],
   "business": [
