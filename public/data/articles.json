@@ -5565,6 +5565,87 @@
           "url": "https://www.reuters.com/business/retail-consumer/us-grocers-serve-up-thanksgiving-deals-even-turkey-prices-climb-2026-11-25/"
         }
       ]
+    },
+    {
+      "id": 24,
+      "slug": "copper-prices-surge-trump-15-percent-copper-tariff-2027",
+      "metaTitle": "Copper Prices Surge on Trump's 15% Copper Tariff",
+      "metaDescription": "Copper prices jumped after Trump set a 15% tariff on refined copper imports from Jan. 1, 2027, rising to 30% in 2028. See what it means for US business.",
+      "title": "Copper Prices Surge as Trump Imposes 15% Tariff on Refined Copper Imports",
+      "excerpt": "Copper prices jumped after Trump set a 15% tariff on refined copper imports from Jan. 1, 2027, rising to 30% in 2028. See what it means for US business.",
+      "category": "business",
+      "date": "31/12/2026",
+      "readTime": "4 Min Read",
+      "image": "/images/copper-refinery-cathode-plates-overhead-crane.webp",
+      "imageAlt": "Overhead crane lifting a long row of cathode plates inside a copper refinery lit in orange",
+      "deatilImage": "/images/large-copper-strip-coils-factory-floor.webp",
+      "deatilImageAlt": "Large rolls of shiny copper strip bound with green bands and lined up on a factory floor",
+      "inlineImage": "/images/copper-coils-row-industrial-rolling-mill.webp",
+      "inlineImageAlt": "Row of copper coils resting on a production line inside a dimly lit industrial rolling mill",
+      "quote": "The new US duty on refined copper starts at 15% on Jan. 1, 2027, and doubles to 30% on Jan. 1, 2028.",
+      "heropara": {
+        "para1": "WASHINGTON — Copper prices surged Thursday after President Donald Trump ordered a 15% tariff on refined copper imports starting Friday, Jan. 1, giving buyers and traders barely a day’s notice before the new duty takes effect.",
+        "para2": "The proclamation, signed Wednesday, doubles the duty to 30% on Jan. 1, 2028. It also covers copper alloys, widening the potential cost to American manufacturers.",
+        "para3": "Markets reacted fast. New York futures jumped as much as 18.6%, London copper gained up to 9% and Shanghai’s most-traded contract hit its daily limit."
+      },
+      "subtitles": {
+        "subtitle1": {
+          "title": "Copper Price Today: Markets Jump on Tariff News",
+          "content": [
+            "Traders wasted no time repricing the metal. On New York’s Comex, the most active contract climbed as high as $6.4965 a pound, its strongest level since Nov. 10.",
+            "Benchmark three-month copper on the London Metal Exchange rose as high as $13,088 a metric ton during Thursday’s session.",
+            "The rally came on the final trading day of 2026 and changed the picture for the year, as London copper had been heading toward its first annual loss since 2022 before the White House announcement reversed that decline.",
+            "In China, the world’s biggest copper consumer, the most-traded contract on the Shanghai Futures Exchange reached its 9% daily ceiling before easing, a sign of how sharply the decision rippled far beyond American borders.",
+            "Mining shares also moved higher, with Freeport-McMoRan, owner of one of only two primary copper smelters in the United States, up nearly 15% in overnight trading as investors bet that domestic producers stand to benefit."
+          ]
+        },
+        "subtitle2": {
+          "title": "Why Trump Is Taxing Refined Copper Imports",
+          "content": [
+            "The White House says the duty is a matter of national security. It argues that the country depends too heavily on foreign refined copper and needs to expand processing at home more quickly.",
+            "Copper is vital to defense equipment, power grids, infrastructure and artificial intelligence projects. The action relies on Section 232 of the Trade Expansion Act of 1962, which allows a president to adjust imports considered a security threat.",
+            "Trump also called for negotiations with trading partners over copper imports, leaving room for further developments. The proclamation followed an updated report from the Commerce secretary, which concluded that the security concern tied to refined copper still persists."
+          ]
+        },
+        "subtitle3": {
+          "title": "How the Copper Tariff Builds on Earlier Duties",
+          "content": [
+            "This is not Washington’s first move on the metal. In July 2025, the administration placed a 50% tariff on certain copper products but did not extend it to refined copper.",
+            "Uncertainty over that gap shaped trade for well over a year, as companies rushed shipments into American warehouses before any new duty could apply. That buildup drained supplies available to buyers in other parts of the world.",
+            "More changes may follow. The Commerce Department is expected to propose adding copper derivatives to the tariffs in the coming weeks, which could bring more goods under the policy."
+          ]
+        },
+        "subtitle4": {
+          "title": "What It Means for US Manufacturers and Consumers",
+          "content": [
+            "Companies that rely on imported copper could soon pay more. Makers of electrical equipment, vehicles and building products are among those exposed, along with construction firms.",
+            "Whether those costs reach consumers will depend on contracts, inventories and how much businesses can absorb. Domestic miners and refiners, meanwhile, may gain pricing power. The White House says Highland Copper, Ivanhoe Electric, Rio Tinto and Wieland are among companies expanding US copper operations.",
+            "Existing stockpiles could soften the immediate blow. Industry estimates put US refined copper inventories at about 1.7 million metric tons, roughly a year of consumption."
+          ]
+        },
+        "subtitle5": {
+          "title": "Copper Tariff 2027: What Happens Next",
+          "content": [
+            "The first test comes as the 15% duty takes effect Friday. Importers will need to review shipment timing, supplier agreements and budgets for the year ahead.",
+            "Investors will watch whether Thursday’s gains hold once trading resumes in January, and whether metal that had been flowing to the United States begins heading elsewhere.",
+            "The bigger question is whether higher import costs will spur enough new American refining. Smelters and refineries take significant time and money to build, while the steeper 30% rate is only a year away."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "White House: Fact sheet on the refined copper tariff",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+        },
+        {
+          "label": "Reuters via U.S. News: Trump signs copper proclamation",
+          "url": "https://money.usnews.com/investing/news/articles/2026-12-30/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1"
+        },
+        {
+          "label": "Mining.com: Copper market reaction",
+          "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/"
+        }
+      ]
     }
   ],
   "sports": [
