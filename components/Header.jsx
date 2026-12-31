@@ -5,7 +5,7 @@ import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
 import { useState, useEffect, useRef, useMemo } from "react";
 import { FaXTwitter } from "react-icons/fa6";
-import { FaRedditAlien } from "react-icons/fa";
+import { FaRedditAlien, FaYoutube } from "react-icons/fa";
 import { LiaSearchSolid } from "react-icons/lia";
 import { HiMenuAlt3, HiX } from "react-icons/hi";
 import { LuInstagram } from "react-icons/lu";
@@ -38,6 +38,11 @@ const socials = [
     Icon: LuInstagram,
   },
   { name: "X", href: "https://x.com/NNews80653", Icon: FaXTwitter },
+  {
+    name: "YouTube",
+    href: "https://www.youtube.com/channel/UCoaLGjhzyP9XglxTo6qgzMQ",
+    Icon: FaYoutube,
+  },
   {
     name: "Reddit",
     href: "https://www.reddit.com/user/Newswire_Ninja_news/",

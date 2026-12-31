@@ -221,7 +221,7 @@ export default function ContactClient() {
                 <p className="text-xs font-bold tracking-widest uppercase text-gray-400 mb-1">
                   Social
                 </p>
-                <div className="flex gap-4 mt-1">
+                <div className="flex flex-wrap gap-4 mt-1">
                   <a
                     href="https://x.com/NNews80653"
                     target="_blank"
@@ -239,6 +239,15 @@ export default function ContactClient() {
                     title="Follow on Instagram"
                   >
                     Instagram
+                  </a>
+                  <a
+                    href="https://www.youtube.com/channel/UCoaLGjhzyP9XglxTo6qgzMQ"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline hover:text-black transition text-xs"
+                    title="Follow on YouTube"
+                  >
+                    YouTube
                   </a>
                   <a
                     href="https://substack.com/@newswireninja"

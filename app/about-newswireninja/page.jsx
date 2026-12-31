@@ -490,6 +490,7 @@ export default function About() {
       sameAs: [
         "https://www.facebook.com/newswireninja",
         "https://www.twitter.com/newswireninja",
+        "https://www.youtube.com/channel/UCoaLGjhzyP9XglxTo6qgzMQ",
       ],
       contactPoint: {
         "@type": "ContactPoint",
@@ -570,6 +571,7 @@ export default function About() {
     sameAs: [
       "https://www.facebook.com/newswireninja",
       "https://www.twitter.com/newswireninja",
+      "https://www.youtube.com/channel/UCoaLGjhzyP9XglxTo6qgzMQ",
     ],
     address: {
       "@type": "PostalAddress",

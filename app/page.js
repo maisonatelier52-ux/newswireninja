@@ -1,5 +1,3 @@
-
-
 import { HeroSection } from "../components/homeComponents/HeroSection";
 import { BannerSection } from "../components/homeComponents/BannerSection";
 import { CategoryGrid } from "../components/homeComponents/CategoryGrid";
@@ -279,6 +277,7 @@ export default function Home() {
     sameAs: [
       "https://www.facebook.com/newswireninja",
       "https://www.twitter.com/newswireninja",
+      "https://www.youtube.com/channel/UCoaLGjhzyP9XglxTo6qgzMQ",
     ],
     contactPoint: {
       "@type": "ContactPoint",
