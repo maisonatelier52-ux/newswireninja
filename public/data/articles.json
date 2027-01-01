@@ -1793,6 +1793,94 @@
           "url": "https://www.scrippsnews.com/world/eisenkot-wins-vote-to-become-israels-prime-minister-unseating-netanyahu"
         }
       ]
+    },
+    {
+      "id": 24,
+      "slug": "new-year-2027-celebrations-fireworks-around-the-world",
+      "metaTitle": "New Year 2027: World Celebrates With Fireworks",
+      "metaDescription": "New Year 2027 celebrations lit up Sydney, London and New York's Times Square with fireworks and hopes for peace, amid tight security and some violence.",
+      "title": "New Year 2027 Celebrations: World Welcomes the Year With Fireworks and Hopes for Peace",
+      "excerpt": "From Sydney Harbour to Times Square, crowds greeted 2027 with fireworks, bells and confetti, while tight security and unrest in parts of Europe tempered the festive mood.",
+      "category": "world",
+      "date": "01/01/2027",
+      "readTime": "4 Min Read",
+      "image": "/images/london-new-year-2027-fireworks-london-eye-big-ben.webp",
+      "imageAlt": "New Year 2027 fireworks burst from the London Eye beside the Big Ben clock tower under a red night sky in London",
+      "deatilImage": "/images/berlin-oberbaum-bridge-new-year-2027-crowd.webp",
+      "deatilImageAlt": "Large crowd celebrates New Year's Eve with fireworks on Berlin's Oberbaum Bridge beside its red-lit brick towers",
+      "inlineImage": "/images/times-square-new-year-2027-reveler-glasses.webp",
+      "inlineImageAlt": "Reveler in a fur hat and sparkling Happy New Year glasses celebrates with eyes closed in a festive crowd",
+      "quote": "The scale of this year's New Year's Eve is the largest one so far. — Fortunato Foti, fireworks creative director",
+      "heropara": {
+        "para1": "NEW YORK — Crowds across the globe welcomed 2027 with fireworks, ringing bells and showers of confetti, sharing hopes for a calmer, more peaceful year from Sydney Harbour to Times Square.",
+        "para2": "An estimated 1 million people watched the New Year's Eve ball drop in New York, where temperatures hovered just above freezing and security was tight.",
+        "para3": "The celebrations unfolded as a temporary ceasefire between Russia and Ukraine faced accusations of violations, and parts of Europe reported fireworks injuries and arrests."
+      },
+      "subtitles": {
+        "subtitle1": {
+          "title": "Times Square Ball Drop Draws Huge New Year's Eve Crowd",
+          "content": [
+            "Revelers packed Times Square for one of America's best-known holiday traditions, which dates to 1907.",
+            "Crowds waved purple and yellow balloons as the glowing ball made its descent and confetti filled the air.",
+            "Visitors from across the United States and abroad waited for hours inside barricaded viewing areas, bundled in heavy coats and festive hats, to secure a good spot for the big midnight countdown in Midtown Manhattan.",
+            "City officials tightened security around the celebration, adding to a worldwide pattern in which police stepped up patrols and crowd controls to protect the many thousands of people who gathered outdoors to welcome 2027.",
+            "More than a ton of confetti was released at midnight, coloring the famous crossroads as spectators cheered, embraced and raised their phones to capture the first moments of 2027 in one of the world's busiest places."
+          ]
+        },
+        "subtitle2": {
+          "title": "Sydney Fireworks Set a New Record",
+          "content": [
+            "Australia delivered one of the night's biggest spectacles. Sydney launched more than 9.9 tons of fireworks from the Harbour Bridge, the Opera House, city landmarks and barges during a 12-minute show that organizers called its largest harbor display yet.",
+            "Some spectators camped along the waterfront from the night before to claim the best views, and large crowds kept building despite light rain. The midnight show came 16 hours ahead of the ball drop in New York.",
+            "Armed police patrolled the city, a visible response to the deadly mass shooting at Bondi Beach in December 2025. Across the Tasman Sea, Auckland greeted the new year with fireworks around its landmark Sky Tower. Earlier, the Pacific island of Kiritimati, also known as Christmas Island, was among the first places on Earth to enter 2027."
+          ]
+        },
+        "subtitle3": {
+          "title": "Bells in Seoul, Bright Skies Over Nairobi",
+          "content": [
+            "In Seoul, thousands braved freezing weather at Bosingak Pavilion, where 17 participants, including Mayor Oh Se-hoon and Olympic archery champion Kim Woo-jin, struck the historic bell 33 times.",
+            "The ceremony marked the start of a year associated with the Red Sheep, and celebrations spread to Gwanghwamun Square, Dongdaemun Design Plaza and Lotte World Tower. In Japan, Buddhist temples rang their bells 108 times in a ritual meant to cleanse worldly desires.",
+            "In Kenya, onlookers raised their phones as colorful lights cascaded across the Nairobi skyline, with many expressing hopes for peace and prosperity in the months ahead."
+          ]
+        },
+        "subtitle4": {
+          "title": "London and Paris Light Up the Night",
+          "content": [
+            "About 100,000 people lined the River Thames in London for a show featuring more than 12,000 fireworks, as Big Ben marked the arrival of midnight. More than 340 lights and lasers added color to the display over the British capital.",
+            "In Paris, crowds filled the Champs-Élysées under strict security while light projections and fireworks transformed the Arc de Triomphe, where the words \"Paris\" and \"2027\" appeared.",
+            "Elsewhere, crowds in Rome watched fireworks outside the Colosseum. In Brazil, huge numbers flocked to Rio de Janeiro's Copacabana Beach for concerts, a drone show and 12 minutes of fireworks."
+          ]
+        },
+        "subtitle5": {
+          "title": "Violence and War Temper the Celebrations",
+          "content": [
+            "Germany's festivities were largely peaceful, but Berlin police reported at least 200 arrests, including for fireworks attacks on emergency workers. In Lower Saxony, a 39-year-old man died after suffering severe head injuries in a fireworks accident.",
+            "In Eastern Europe, a 48-hour ceasefire brought hope of a quieter holiday, although Russia and Ukraine accused each other of breaking it. For many families, the wish for lasting peace remained the night's most pressing resolution."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "PBS News (AP): World greets 2027 with spectacular fireworks",
+          "url": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations"
+        },
+        {
+          "label": "WCVB (AP): Crowds ring in 2027 with fireworks and hopes for peace",
+          "url": "https://www.wcvb.com/article/first-nations-welcome-in-2027-as-world-celebrates-a-new-year/74822644"
+        },
+        {
+          "label": "RTE: Global celebrations usher in 2027",
+          "url": "https://www.rte.ie/news/2027/0101/1604446-new-years-day/"
+        },
+        {
+          "label": "The Korea Times: Thousands brave cold to ring in 2027 in Seoul",
+          "url": "https://www.koreatimes.co.kr/southkorea/20270101/thousands-brave-cold-to-ring-in-2027-in-seoul"
+        },
+        {
+          "label": "Yahoo News (dpa): Germany rings in 2027 amid arrests and fireworks injuries",
+          "url": "https://www.yahoo.com/news/world/articles/germany-rings-2027-amid-arrests-050324367.html"
+        }
+      ]
     }
   ],
   "politics": [
