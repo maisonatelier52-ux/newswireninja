@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { FaXTwitter } from "react-icons/fa6";
-import { FaRedditAlien, FaYoutube } from "react-icons/fa";
+import { FaRedditAlien } from "react-icons/fa";
 import { LuInstagram } from "react-icons/lu";
 import { BsSubstack } from "react-icons/bs";
 import { SiMedium } from "react-icons/si";
@@ -19,11 +19,6 @@ const socials = [
     Icon: LuInstagram,
   },
   { name: "X", href: "https://x.com/NNews80653", Icon: FaXTwitter },
-  {
-    name: "YouTube",
-    href: "https://www.youtube.com/channel/UCoaLGjhzyP9XglxTo6qgzMQ",
-    Icon: FaYoutube,
-  },
   {
     name: "Reddit",
     href: "https://www.reddit.com/user/Newswire_Ninja_news/",

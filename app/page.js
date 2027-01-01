@@ -277,7 +277,6 @@ export default function Home() {
     sameAs: [
       "https://www.facebook.com/newswireninja",
       "https://www.twitter.com/newswireninja",
-      "https://www.youtube.com/channel/UCoaLGjhzyP9XglxTo6qgzMQ",
     ],
     contactPoint: {
       "@type": "ContactPoint",
