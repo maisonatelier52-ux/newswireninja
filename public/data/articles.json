@@ -3818,6 +3818,94 @@
           "url": "https://www.canada.ca/en/global-affairs/news/2026/12/joint-statement-by-the-foreign-ministers-of-canada-brazil-and-mexico-on-the-situation-in-cuba.html"
         }
       ]
+    },
+    {
+      "id": 25,
+      "slug": "new-congress-2027-generational-shift",
+      "metaTitle": "New Congress 2027: Gen X Tops Boomers as Democrats Lead",
+      "metaDescription": "The new Congress convenes on Jan. 3 with Democrats in control, Gen X outnumbering boomers and war powers votes on Iran and Cuba expected in its first week.",
+      "title": "New Congress Brings Generational Shift as Democrats Prepare to Take Control",
+      "excerpt": "A younger 120th Congress takes office Sunday, with Gen X overtaking baby boomers and Democrats ready to challenge President Trump on Iran and Cuba.",
+      "category": "politics",
+      "date": "02/01/2027",
+      "readTime": "3 Min Read",
+      "keywords": [
+        "new Congress 2027",
+        "120th Congress",
+        "when does the new Congress start",
+        "who controls Congress in 2027",
+        "Hakeem Jeffries speaker",
+        "Gen X in Congress",
+        "average age of Congress",
+        "war powers resolution Iran"
+      ],
+      "image": "/images/new-congress-members-selfie-us-capitol-steps.webp",
+      "imageAlt": "New members of Congress take a selfie on the U.S. Capitol steps as other lawmakers gather and talk behind them",
+      "quote": "“We will deploy every tool available to stop this endless war.” — Rep. Hakeem Jeffries",
+      "heropara": {
+        "para1": "WASHINGTON — A noticeably younger Congress will take office Sunday, handing Democrats control of the House and Senate as they prepare to confront President Donald Trump over military action abroad.",
+        "para2": "The 120th Congress convenes at noon Eastern on Jan. 3. Its median age will be 57.5 years, nearly a year and a half lower than the outgoing Congress, according to an Associated Press analysis.",
+        "para3": "It is the steepest drop following a midterm election since at least 1919."
+      },
+      "subtitles": {
+        "subtitle1": {
+          "title": "Gen X Overtakes Baby Boomers in Congress",
+          "content": [
+            "For the first time, Generation X will be the largest age group on Capitol Hill. The new Congress will include 232 Gen X lawmakers and 185 baby boomers, a sharp turnaround from the outgoing session, when boomers held the edge.",
+            "Millennials are gaining ground, too. Their ranks will climb to 102 from 71 at the start of the last Congress.",
+            "Much of the change comes from 135 newcomers who have a median age of 48.4, a figure that excludes House members moving to the Senate and shows how sharply this freshman class differs from the Congress it is joining.",
+            "Democrats account for most of the shift, with their median age across both chambers falling 3.5 years to 55.9, while the Republican median moves the other way and rises by almost a full year to reach 59.7 years old.",
+            "At 26, Republican Rep.-elect Michael Alfonso of Wisconsin will be the youngest member of the new Congress, arriving in Washington just one year above the minimum age of 25 the Constitution sets for serving in the House."
+          ]
+        },
+        "subtitle2": {
+          "title": "Democrats Take Control of the House and Senate",
+          "content": [
+            "Democrats will open the session with a 260-175 House majority, their largest in about three decades. In the Senate, they will hold a 56-44 advantage, counting two independents who caucus with the party.",
+            "House Democratic leader Hakeem Jeffries of New York is expected to be elected speaker Sunday. He would become the first Black American to hold the job.",
+            "Sen. Chuck Schumer, also of New York, is set to lead the Senate majority. The new lineup gives Democrats control of committee gavels, hearing schedules and subpoena power for the final two years of Trump’s term."
+          ]
+        },
+        "subtitle3": {
+          "title": "Iran and Cuba War Powers Votes Come First",
+          "content": [
+            "Foreign policy is poised to dominate the opening week. Trump announced Friday that the U.S. had resumed major combat operations against Iran, citing what he described as Iranian plots to assassinate him and other American officials.",
+            "Democrats have questioned that justification. Jeffries said the House will advance binding legislation to end the war early next week, going beyond the largely symbolic measures Congress has considered before.",
+            "House Democrats also plan to take up a war powers resolution on Cuba, following U.S. strikes on the island this week.",
+            "Passage would not guarantee an end to either military campaign. Trump can veto legislation, and overriding him requires a two-thirds vote in both chambers, meaning Democrats would need substantial Republican support."
+          ]
+        },
+        "subtitle4": {
+          "title": "Veteran Lawmakers Give Way to a New Class",
+          "content": [
+            "The generational turnover follows a wave of retirements and sweeping Democratic gains in November. Former House Speaker Nancy Pelosi, 86, and former Senate Republican leader Mitch McConnell, 84, are among the prominent figures leaving Congress.",
+            "McConnell’s Kentucky seat will go to Republican Andy Barr, 53. In Louisiana, Julia Letlow, 45, succeeds Bill Cassidy, 69, after defeating him in last year’s Republican primary.",
+            "Still, Congress is hardly young. Plenty of older lawmakers are returning, and some members of the incoming class are well into the later stages of their careers."
+          ]
+        },
+        "subtitle5": {
+          "title": "What Happens on Jan. 3",
+          "content": [
+            "The House must first choose a speaker before its members can be sworn in. Senators elected in November will take their oaths after their chamber convenes.",
+            "Lawmakers will then turn to organizing committees and setting an agenda. Beyond the conflicts overseas, they face voter concerns about high costs, health care and government accountability.",
+            "The early war powers votes will offer the first test of how far the new majority can go, and how many Republicans are prepared to break with the president."
+          ]
+        }
+      },
+      "sources": [
+        {
+          "label": "AP: Congress is getting younger after Democratic victories",
+          "url": "https://www.clickondetroit.com/news/politics/2027/01/02/congress-is-getting-younger-after-democratic-victories-ap-analysis-shows/"
+        },
+        {
+          "label": "The Hill: Jeffries, Schumer vow to end war after Iran strikes",
+          "url": "https://thehill.com/the-120/6312272-schumer-jeffries-slam-iran-strikes/"
+        },
+        {
+          "label": "Axios: Democrats slam fresh Iran strikes",
+          "url": "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers"
+        }
+      ]
     }
   ],
   "business": [
